@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	golang.org/x/crypto v0.61.0
 	gopkg.in/yaml.v3 v3.0.1
-	tailscale.com v1.106.4
+	tailscale.com v1.106.5
 )
 
 require (
